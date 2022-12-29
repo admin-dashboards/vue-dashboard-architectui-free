@@ -5,7 +5,7 @@
   "scripts": {
     "deploy": "yarn build && node deploy",
     "serve": "vue-cli-service serve",
-    "build": "vue-cli-service build",
+    "build": "node init && vue-cli-service build",
     "lint": "vue-cli-service lint"
   },
   "dependencies": {
